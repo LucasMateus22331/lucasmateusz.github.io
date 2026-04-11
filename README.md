@@ -1,29 +1,66 @@
-💼 Portfólio de Estágio em Desenvolvimento
+💼 Portfólio de Desenvolvimento
+Projetos, Práticas e Evolução Contínua
 
-Repositório criado com o objetivo de apresentar projetos, exercícios e práticas desenvolvidas durante minha formação em Desenvolvimento de Software, com foco em aprendizado contínuo e aplicação de conceitos fundamentais da área.
+Repositório criado para demonstrar minha evolução como desenvolvedor, reunindo projetos práticos, estudos e aplicações reais de conceitos de programação.
 
-Este portfólio é voltado para processos seletivos de estágio, demonstrando organização, lógica de programação e boas práticas de código.
+📌 Sobre o Portfólio
 
-🎯 Objetivo do Projeto
+Este repositório funciona como um hub de aprendizado e desenvolvimento, onde concentro projetos construídos ao longo da minha jornada na área de tecnologia.
 
-Demonstrar conhecimentos básicos e intermediários em desenvolvimento
+O foco principal é demonstrar:
 
-Praticar estruturação de projetos
+Organização de código
+Evolução técnica ao longo do tempo
+Capacidade de resolver problemas
+Aplicação prática de conceitos
+🎯 Objetivo
 
-Aplicar conceitos aprendidos em cursos e estudos pessoais
+Este portfólio foi desenvolvido com o propósito de:
 
-Evoluir tecnicamente para o mercado de trabalho
-
+💡 Consolidar conhecimentos em desenvolvimento de software
+🧠 Praticar lógica de programação e resolução de problemas
+🏗️ Estruturar projetos de forma profissional
+📈 Evoluir continuamente com novos desafios
+💼 Servir como material para processos seletivos de estágio
+🧠 O que você vai encontrar aqui
+📁 Projetos práticos (simples → intermediários)
+🧪 Exercícios de lógica
+🔧 Experimentos com novas tecnologias
+🚀 Aplicações em desenvolvimento
 🛠️ Tecnologias Utilizadas
+- JavaScript (ES6+)
+- HTML5
+- CSS3
+- Node.js (em aprendizado)
+- Git & GitHub
+🔐 Funcionalidades em Desenvolvimento
+Sistema de autenticação de usuários
+Organização de projetos por categorias
+Melhorias na estrutura e documentação
+📁 Organização do Repositório
+portfolio/
+│
+├── projetos/
+├── exercicios/
+├── estudos/
+└── README.md
+📈 Evolução Contínua
 
-JavaScript
+Este repositório está em constante atualização.
+Novos projetos, melhorias e refatorações serão adicionados conforme avanço nos estudos.
 
-Node.js (em processo)
+🚀 Diferencial
 
-Git & GitHub
+Mais do que apenas código, este portfólio representa:
 
-HTML / CSS 
+Disciplina nos estudos
+Consistência no aprendizado
+Interesse real pela área de tecnologia
+👨‍💻 Autor
 
-obs: sera feito um perfil de autenticação de usuários
+Desenvolvido por Lucas Mateusz
 
-*copie e desenvolva do seu jeito*
+📌 Observação
+
+Este projeto faz parte do meu processo de aprendizado.
+Sugestões, feedbacks e contribuições são sempre bem-vindos.
